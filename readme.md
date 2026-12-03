@@ -145,6 +145,7 @@ Projects & resources building with iroh!
 - [Bru](https://github.com/sverrejb/bru) - Read and send your phone's SMS, and sync clipboard text, from your desktop.
 - [Dash Chat](https://darksoil.studio) - Secure Chat for Internet Shutdowns.
 - [Delta Chat](https://delta.chat) - A decentralized and secure messenger app.
+- [myShared](https://github.com/jaaparenas/myShared) - Serverless peer-to-peer chat and file sharing with ephemeral rooms, built with iroh and Tauri.
 - [Tauri + Leptos + Tailwind CSS + Iroh + Keyhive/Beelay](https://github.com/Zyell/beelay-iroh-chat) - Proof of concept chat app combining automerge keyhive/beelay, iroh and tauri.
 - [Tauri Chat Example](https://github.com/jamessizeland/peer-to-peer) - Example cross-platform chat app demo, using Tauri v2 & React.
 - [Rostra](https://radicle.network/nodes/radicle.dpc.pw/rad%3AzzK566qFsZnXomX2juRjxj9K1LuF) - A p2p (or rather f2f) social network.
