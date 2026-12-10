@@ -4,7 +4,7 @@
 
 <!--lint ignore no-dead-urls-->
 
-# Awesome Iroh [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![lint](https://github.com/n0-computer/awesome-iroh/actions/workflows/lint.yaml/badge.svg)
+# Awesome Iroh [[https://awesome.re/badge.svg]](https://awesome.re) [https://github.com/n0-computer/awesome-iroh/actions/workflows/lint.yaml/badge.svg]
 
 <!-- subtitle -->
 
@@ -87,6 +87,7 @@ Projects & resources building with iroh!
 - [iroh-ssh-android](https://github.com/futpib/iroh-ssh-android) - Android SSH client for hosts running iroh-ssh (and OpenSSH too).
 - [pai-sho](https://github.com/cablehead/pai-sho) - P2P TCP port forwarding: dumbpipe, but multiple ports, and it reconnects.
 - [Rayfish](https://github.com/rayfish/rayfish) - A P2P mesh VPN that connects peers by cryptographic identity instead of IP address.
+- [Remote Control](https://github.com/Peteroooooooo/remote-control) - Single-exe, P2P-first Windows remote desktop (up to 144 fps), Android hub, terminal, and AI Agent CLI with self-hosted relay support.
 - [Resilum Core](https://github.com/Resilum/resilum-core) - Multi-transport Reticulum node: one peer identity across Tor, I2P, Yggdrasil, BLE and iroh/QUIC, with LXMF messaging and SOCKS5 egress.
 - [Tunnet](https://github.com/tunnetio/Tunnet) - Open-source mesh networking platform that scales from direct p2p connections for individuals to fully managed deployments for large organizations.
 - [Wispers Access](https://github.com/s-te-ch/wispers-access) - Share a web app with people you invite, without publishing it to the internet. Native phone and desktop apps, with iroh as the default p2p transport.
@@ -178,7 +179,7 @@ Projects & resources building with iroh!
 
 ### Semi-official
 
--  [@n0iroh](https://mastodon.social/@n0iroh)
+-  [@n0iroh](https://mastodon.social/@n0iroh)
 - [matrix room](https://matrix.to/#/!KRxGKHTZtCEENtOPRH:matrix.org?via=matrix.org&via=codelutin.com&via=mauve.moe)
 
 ## Contributing
