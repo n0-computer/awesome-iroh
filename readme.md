@@ -111,6 +111,7 @@ Projects & resources building with iroh!
 - [sendblob](https://github.com/hboisgibault/sendblob) - Share files from the browser ([sendblob.app](https://sendblob.app)) via iroh-blobs relays, interoperable with any iroh node.
 - [Sendme-egui](https://github.com/zignig/sendme-egui) - Egui interface for sendme.
 - [Sendme](https://github.com/n0-computer/sendme) - A tool to send files and directories, based on iroh.
+- [srsendd](https://github.com/Sentrix-Group/srsendd) - Send files, folders and text between devices from a terminal, an Android app or a browser, with resume and no account.
 - [Strada](https://strada.tech) - Beatiful file transfer & management with no cloud costs.
 
 ## Frameworks
