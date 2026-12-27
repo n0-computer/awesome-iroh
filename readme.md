@@ -112,6 +112,7 @@ Projects & resources building with iroh!
 - [Sendme-egui](https://github.com/zignig/sendme-egui) - Egui interface for sendme.
 - [Sendme](https://github.com/n0-computer/sendme) - A tool to send files and directories, based on iroh.
 - [Strada](https://strada.tech) - Beatiful file transfer & management with no cloud costs.
+- [Waft](https://github.com/Today20092/waft) - Send files between your phones, computers and browsers with no account, and to LocalSend and Magic Wormhole devices.
 
 ## Frameworks
 
@@ -127,6 +128,7 @@ Projects & resources building with iroh!
 - [iroh-lighthouse](https://github.com/Jezza/iroh-lighthouse) - A self-hostable rendezvous server for topic based peer discovery.
 - [iroh-rings](https://github.com/rikettsie/iroh-rings) - A relationship-based access control protocol for resources over iroh.
 - [irpc](https://github.com/n0-computer/irpc) - RPC for memory, quinn or iroh connections.
+- [PeerDrop](https://github.com/Today20092/peerdrop) - An open protocol, Rust library and command for sending files and folders between independent apps.
 
 ## Games and 3D
 
