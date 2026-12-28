@@ -72,6 +72,7 @@ Projects & resources building with iroh!
 - [biter](https://github.com/LukeDSchenk/biter) - Synchronize device clipboards via iroh.
 - [linXiv](https://github.com/linxiv-dev/linXiv) - Local-first academic paper manager with p2p sharing enabled using iroh.
 - [p2pmux](https://github.com/pelazas/p2pmux) - Terminal multiplexer where every pane is a PTY on its owner's own machine.
+- [sub-human](https://github.com/tatimblin/sub-human) - Multiplayer for Claude Code. Connect sessions on any machine over iroh, and your Claudes message each other the way subagents do.
 - [Teamtype](https://github.com/teamtype/teamtype) - Editor-agnostic, real-time collaborative editing of local text files.
 - [Zeco](https://github.com/julianbuettner/zeco) - Share zellij sessions via the internet (using iroh).
 
