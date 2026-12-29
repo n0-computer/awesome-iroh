@@ -99,7 +99,7 @@ Projects & resources building with iroh!
 - [ARK Drop Desktop](https://github.com/ARK-Builders/ARK-Drop-Desktop) - Use QR codes to quickly send and receive files between devices.
 - [Alt-sendme](https://github.com/tonyantony300/alt-sendme) - A cross-platform desktop application for file sharing, built with Tauri.
 - [Chorrent](https://github.com/mrsarthi/Chorrent) - A BitTorrent-style swarm file transfer library and CLI: downloads pull verified pieces from every sharer at once.
-- [DataBeam](https://github.com/vinay-winai/DataBeam) - File sharing desktop app with features like: share via short custom code or QR code, share text, auto-retry on failure, and automatic overwrite conflict resolution.
+- [DataBeam](https://github.com/vinay-winai/DataBeam) - Native P2P file-sharing client for Desktop and Android combining Iroh `sendme` and `croc` for durable transfers that survive network switches and device restarts, with paired devices and direct Wi-Fi hotspot sharing ([website](https://wisesloth.pages.dev/DataBeam/)).
 - [Dropwire](https://github.com/muhamadjawdatsalemalakoum/dropwire) - Send any file directly between devices, end-to-end encrypted and resumable, with no account and no server.
 - [fsend](https://github.com/maxomatic458/fsend) - Peer-to-peer file sharing webapp and cli tool, allows transferring of files and folders with resumable transfers.
 - [iroh_send](https://github.com/thiswillbeyourgithub/iroh-send) - Send files or directories by sharing an env variable (python).
